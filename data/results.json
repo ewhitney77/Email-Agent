@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:34:27+00:00",
+  "generated_at": "2026-12-08T17:55:59+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -7,7 +7,7 @@
     "distribution_intelligence_pm"
   ],
   "company_count": 9,
-  "total_matches": 7,
+  "total_matches": 8,
   "companies": [
     {
       "company": "HubSpot",
@@ -18,14 +18,14 @@
       "roles": [
         {
           "title": "Lead Solutions Engineer | Upmarket, ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/7873690?gh_jid=7873690",
+          "url": "https://careers.hubspot.com/en/jobs/8401399?gh_jid=8401399",
           "score": 0.663,
           "matched": true,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Lead Solutions Engineer | Upmarket, ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/8401399?gh_jid=8401399",
+          "url": "https://careers.hubspot.com/en/jobs/7873690?gh_jid=7873690",
           "score": 0.663,
           "matched": true,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -60,14 +60,14 @@
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
+          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
+          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -101,13 +101,6 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Lead Solutions Engineer - German Speaking",
-          "url": "https://careers.hubspot.com/en/jobs/8222830?gh_jid=8222830",
-          "score": 0.5197,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Associate, Corporate Development",
           "url": "https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961",
           "score": 0.5163,
@@ -123,29 +116,15 @@
         },
         {
           "title": "Outbound Business Development Representative (BDR)",
-          "url": "https://careers.hubspot.com/en/jobs/8031160?gh_jid=8031160",
-          "score": 0.5093,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Outbound Business Development Representative (BDR)",
           "url": "https://careers.hubspot.com/en/jobs/8035238?gh_jid=8035238",
           "score": 0.5093,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Lead PreSales Engineer - German Speaking",
-          "url": "https://careers.hubspot.com/en/jobs/8223099?gh_jid=8223099",
-          "score": 0.5078,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Lead PreSales Engineer - German Speaking",
-          "url": "https://careers.hubspot.com/en/jobs/6887348?gh_jid=6887348",
-          "score": 0.5078,
+          "title": "Outbound Business Development Representative (BDR)",
+          "url": "https://careers.hubspot.com/en/jobs/8031160?gh_jid=8031160",
+          "score": 0.5093,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -228,13 +207,6 @@
         },
         {
           "title": "Outbound Business Development Representative - ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/8333090?gh_jid=8333090",
-          "score": 0.4464,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Outbound Business Development Representative - ANZ",
           "url": "https://careers.hubspot.com/en/jobs/8034906?gh_jid=8034906",
           "score": 0.4464,
           "matched": false,
@@ -243,6 +215,13 @@
         {
           "title": "Outbound Business Development Representative - ANZ",
           "url": "https://careers.hubspot.com/en/jobs/8040674?gh_jid=8040674",
+          "score": 0.4464,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Outbound Business Development Representative - ANZ",
+          "url": "https://careers.hubspot.com/en/jobs/8333090?gh_jid=8333090",
           "score": 0.4464,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -270,14 +249,14 @@
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
+          "url": "https://careers.hubspot.com/en/jobs/8223123?gh_jid=8223123",
           "score": 0.4237,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/8223123?gh_jid=8223123",
+          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
           "score": 0.4237,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -347,13 +326,6 @@
         },
         {
           "title": "Lead Corporate Account Executive - France",
-          "url": "https://careers.hubspot.com/en/jobs/5986217?gh_jid=5986217",
-          "score": 0.326,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Lead Corporate Account Executive - France",
           "url": "https://careers.hubspot.com/en/jobs/5986215?gh_jid=5986215",
           "score": 0.326,
           "matched": false,
@@ -367,6 +339,20 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
+          "title": "Lead Corporate Account Executive - France",
+          "url": "https://careers.hubspot.com/en/jobs/5986217?gh_jid=5986217",
+          "score": 0.326,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+          "url": "https://careers.hubspot.com/en/jobs/5986428?gh_jid=5986428",
+          "score": 0.3177,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH",
           "url": "https://careers.hubspot.com/en/jobs/5986427?gh_jid=5986427",
           "score": 0.3113,
@@ -375,14 +361,14 @@
         },
         {
           "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Ireland Basierend)",
-          "url": "https://careers.hubspot.com/en/jobs/6046168?gh_jid=6046168",
+          "url": "https://careers.hubspot.com/en/jobs/6046172?gh_jid=6046172",
           "score": 0.3099,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Ireland Basierend)",
-          "url": "https://careers.hubspot.com/en/jobs/6046172?gh_jid=6046172",
+          "url": "https://careers.hubspot.com/en/jobs/6046168?gh_jid=6046168",
           "score": 0.3099,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -430,9 +416,179 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
+          "title": "Quote to Cash Coordinator - English Speaking",
+          "url": "https://careers.hubspot.com/en/jobs/8385990?gh_jid=8385990",
+          "score": 0.277,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "\u76f4\u8ca9\u55b6\u696d (500\u540d\u301c\u898f\u6a21\u4f01\u696d\u62c5\u5f53) / Lead Account Executive, Corporate (Direct Sales)",
+          "url": "https://careers.hubspot.com/en/jobs/6225701?gh_jid=6225701",
+          "score": 0.0569,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "\u30a4\u30f3\u30b5\u30a4\u30c9\u30bb\u30fc\u30eb\u30b9 / Business Development Rep (BDR)",
           "url": "https://careers.hubspot.com/en/jobs/7083778?gh_jid=7083778",
           "score": 0.0154,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        }
+      ]
+    },
+    {
+      "company": "Zillow",
+      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
+      "error": null,
+      "match_count": 1,
+      "top_score": 0.6315,
+      "roles": [
+        {
+          "title": "Business Intelligence Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Business-Intelligence-Manager_P751892-2",
+          "score": 0.6315,
+          "matched": true,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Specialist, Business Intelligence",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Senior-Specialist--Business-Intelligence_P751891-2",
+          "score": 0.586,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Strategist, Leadership Development",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Strategist--Leadership-Development_P752248-1",
+          "score": 0.4764,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Sourcing Project Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Sourcing-Project-Manager_P751645-1",
+          "score": 0.4644,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Strategist, Career Development",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Strategist--Career-Development_P752245-1",
+          "score": 0.461,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Zillow Product Support",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Zillow-Product-Support_P752044-1",
+          "score": 0.4379,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Software Development Engineer (Q2C Platform)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Senior-Software-Development-Engineer--Q2C-Platform-_P752140-1",
+          "score": 0.4112,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Software Development Engineer (Q2C Platform)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Senior-Software-Development-Engineer--Q2C-Platform-_P752136-1",
+          "score": 0.411,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Software Development Manager (Q2C Platform)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Senior-Software-Development-Manager--Q2C-Platform-_P752145-1",
+          "score": 0.407,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Manager, Production Support",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Manager--Production-Support_P752250-1",
+          "score": 0.404,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Program Manager, ZHL Sales Enablement",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Program-Manager--ZHL-Sales-Enablement_P751841-1",
+          "score": 0.3682,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Closing Disclosure Analyst",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Closing-Disclosure-Analyst_P751369-1",
+          "score": 0.3638,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Instructional Designer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Instructional-Designer_P751842-1",
+          "score": 0.3532,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Mortgage Loan Officer (Seattle, WA)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Mortgage-Loan-Officer--Seattle--WA-_P749620",
+          "score": 0.3479,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Washington)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-WA/Remote-Mortgage-Loan-Officer--Washington-_P749619-1",
+          "score": 0.3188,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Virginia)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-VA/Remote-Mortgage-Loan-Officer--Virginia-_P749589-1",
+          "score": 0.3093,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Washington DC)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Washington-DC-DC-Massachusetts-Ave-NW/Remote-Mortgage-Loan-Officer--Washington-DC-_P749593-1",
+          "score": 0.306,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Paralegal, People Legal",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Paralegal--People-Legal_P751978-1",
+          "score": 0.3007,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Software Development Engineer, FrontEnd",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
+          "score": 0.2737,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Regional Designated Broker - Northeast Territory Lead",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Regional-Designated-Broker---Northeast-Territory-Lead_P751863",
+          "score": 0.269,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Zillow\u2019s Global Applicant Privacy Notice",
+          "url": "https://www.zillow.com/careers/global-applicant-privacy-notice/",
+          "score": 0.0673,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         }
@@ -495,22 +651,22 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Commercial & Mid-Market Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8130580/?gh_jid=8130580",
-          "score": 0.5521,
+          "title": "Director, Sales Engineering - ASEAN",
+          "url": "https://careers.datadoghq.com/detail/8172864/?gh_jid=8172864",
+          "score": 0.552,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Director, Enterprise Sales",
-          "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886",
+          "url": "https://careers.datadoghq.com/detail/8303221/?gh_jid=8303221",
           "score": 0.5519,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Director, Enterprise Sales",
-          "url": "https://careers.datadoghq.com/detail/8303221/?gh_jid=8303221",
+          "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886",
           "score": 0.5519,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -628,23 +784,16 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Commercial Account Executive (Hong Kong and Taiwan Market)",
-          "url": "https://careers.datadoghq.com/detail/7919037/?gh_jid=7919037",
-          "score": 0.5191,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Commercial Account Executive - Sao Paulo (Portuguese Speaking)",
-          "url": "https://careers.datadoghq.com/detail/7792997/?gh_jid=7792997",
-          "score": 0.5178,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
           "title": "Curriculum Manager, Product",
           "url": "https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192",
           "score": 0.5152,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Channels - Global Systems Integrators (EMEA)",
+          "url": "https://careers.datadoghq.com/detail/8441585/?gh_jid=8441585",
+          "score": 0.5119,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -712,6 +861,13 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Customer Success Associate - France",
+          "url": "https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140",
+          "score": 0.4889,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "Content Optimization Specialist",
           "url": "https://careers.datadoghq.com/detail/8246307/?gh_jid=8246307",
           "score": 0.4884,
@@ -743,6 +899,13 @@
           "title": "Director, Engineering",
           "url": "https://careers.datadoghq.com/detail/8098863/?gh_jid=8098863",
           "score": 0.4773,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Enterprise Security Sales",
+          "url": "https://careers.datadoghq.com/detail/8372066/?gh_jid=8372066",
+          "score": 0.4769,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -827,13 +990,6 @@
           "title": "Certification Program Lead",
           "url": "https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250",
           "score": 0.4137,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Commercial & Mid-Market Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8131949/?gh_jid=8131949",
-          "score": 0.2581,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -1061,162 +1217,6 @@
       ]
     },
     {
-      "company": "Zillow",
-      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
-      "error": null,
-      "match_count": 0,
-      "top_score": 0.4761,
-      "roles": [
-        {
-          "title": "Senior Strategist, Leadership Development",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Strategist--Leadership-Development_P752248-1",
-          "score": 0.4761,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Sourcing Project Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Sourcing-Project-Manager_P751645-1",
-          "score": 0.4623,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Strategist, Career Development",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Strategist--Career-Development_P752245-1",
-          "score": 0.4611,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Director, Zillow Product Support",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Director--Zillow-Product-Support_P752044-1",
-          "score": 0.4365,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Sales Specialist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Activation-Specialist_P751926-1",
-          "score": 0.4341,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Appraisal Order Specialist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Appraisal-Order-Specialist_P752229-1",
-          "score": 0.4005,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Senior Software Development Engineer, FrontEnd",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
-          "score": 0.3894,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "External Reporting and Technical Accounting Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/External-Reporting-and-Technical-Accounting-Manager_P752098",
-          "score": 0.3692,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Program Manager, ZHL Sales Enablement",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Program-Manager--ZHL-Sales-Enablement_P751841-1",
-          "score": 0.3675,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Manager, Purchase to Pay",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Purchase-to-Pay_P752003-1",
-          "score": 0.3638,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Senior Instructional Designer",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Instructional-Designer_P751842-1",
-          "score": 0.3523,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Mortgage Loan Officer (Seattle, WA)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Mortgage-Loan-Officer--Seattle--WA-_P749620",
-          "score": 0.3478,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Workplace Experience Lead, India",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Workplace-Experience-Lead--India_P752180",
-          "score": 0.3234,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Washington)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-WA/Remote-Mortgage-Loan-Officer--Washington-_P749619-1",
-          "score": 0.3187,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Virginia)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-VA/Remote-Mortgage-Loan-Officer--Virginia-_P749589-1",
-          "score": 0.3091,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Maryland)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-MD/Remote-Mortgage-Loan-Officer--Maryland-_P749579-1",
-          "score": 0.3074,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Washington DC)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Washington-DC-DC-Massachusetts-Ave-NW/Remote-Mortgage-Loan-Officer--Washington-DC-_P749593-1",
-          "score": 0.3061,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior External Reporting & Technical Accounting Associate",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-External-Reporting---Technical-Accounting-Associate_P752119-1",
-          "score": 0.3017,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Paralegal, People Legal",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Paralegal--People-Legal_P751978-1",
-          "score": 0.3007,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Regional Designated Broker - Northeast Territory Lead",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Regional-Designated-Broker---Northeast-Territory-Lead_P751863",
-          "score": 0.2702,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Zillow\u2019s Global Applicant Privacy Notice",
-          "url": "https://www.zillow.com/careers/global-applicant-privacy-notice/",
-          "score": 0.0673,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        }
-      ]
-    },
-    {
       "company": "Wasabi Technologies",
       "url": "https://wasabi.com/company/careers",
       "error": null,
@@ -1298,7 +1298,7 @@
         {
           "title": "See all our locations",
           "url": "https://www.dynatrace.com/careers/locations/",
-          "score": 0.2151,
+          "score": 0.215,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
