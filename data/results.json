@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:13:24+00:00",
+  "generated_at": "2026-12-10T13:33:11+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -39,14 +39,14 @@
         },
         {
           "title": "Principal Machine Learning Engineer",
-          "url": "https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193",
+          "url": "https://careers.hubspot.com/en/jobs/8236723?gh_jid=8236723",
           "score": 0.5652,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Principal Machine Learning Engineer",
-          "url": "https://careers.hubspot.com/en/jobs/8236723?gh_jid=8236723",
+          "url": "https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193",
           "score": 0.5652,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -60,14 +60,14 @@
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
+          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
+          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -83,13 +83,6 @@
           "title": "Account Executive, Mid Market - North Asia",
           "url": "https://careers.hubspot.com/en/jobs/5990844?gh_jid=5990844",
           "score": 0.5287,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Business Development Representative - English Speaking (UKI and Nordilux)",
-          "url": "https://careers.hubspot.com/en/jobs/8038099?gh_jid=8038099",
-          "score": 0.5271,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -143,23 +136,16 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
+          "title": "Principal Software Engineer",
+          "url": "https://careers.hubspot.com/en/jobs/8195046?gh_jid=8195046",
+          "score": 0.4637,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "Manager, Strategy & Operations",
           "url": "https://careers.hubspot.com/en/jobs/8256926?gh_jid=8256926",
           "score": 0.4632,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Graduate Opportunity: Sales & Business Development Representative",
-          "url": "https://careers.hubspot.com/en/jobs/8223364?gh_jid=8223364",
-          "score": 0.4628,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Graduate Opportunity: Business Development Representative",
-          "url": "https://careers.hubspot.com/en/jobs/8354521?gh_jid=8354521",
-          "score": 0.4619,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -192,27 +178,6 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Outbound Business Development Representative - ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/8040674?gh_jid=8040674",
-          "score": 0.4464,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Outbound Business Development Representative - ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/8034906?gh_jid=8034906",
-          "score": 0.4464,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Outbound Business Development Representative - ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/8333090?gh_jid=8333090",
-          "score": 0.4464,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Senior Account Executive, Mid Market - Nordics (English Speaking)",
           "url": "https://careers.hubspot.com/en/jobs/5986345?gh_jid=5986345",
           "score": 0.4441,
@@ -221,14 +186,14 @@
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
+          "url": "https://careers.hubspot.com/en/jobs/8223123?gh_jid=8223123",
           "score": 0.4237,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/8223123?gh_jid=8223123",
+          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
           "score": 0.4237,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -241,9 +206,16 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "English Customer Support Specialist - Bulgaria",
+          "title": "German Customer Support Specialist",
+          "url": "https://careers.hubspot.com/en/jobs/8153107?gh_jid=8153107",
+          "score": 0.418,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "English Customer Support Specialist",
           "url": "https://careers.hubspot.com/en/jobs/8153109?gh_jid=8153109",
-          "score": 0.404,
+          "score": 0.413,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -277,14 +249,14 @@
         },
         {
           "title": "Senior Account Executive, Mid-Market -France",
-          "url": "https://careers.hubspot.com/en/jobs/5986120?gh_jid=5986120",
+          "url": "https://careers.hubspot.com/en/jobs/5986119?gh_jid=5986119",
           "score": 0.3718,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Senior Account Executive, Mid-Market -France",
-          "url": "https://careers.hubspot.com/en/jobs/5986119?gh_jid=5986119",
+          "url": "https://careers.hubspot.com/en/jobs/5986120?gh_jid=5986120",
           "score": 0.3718,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -305,14 +277,14 @@
         },
         {
           "title": "Lead Corporate Account Executive - France",
-          "url": "https://careers.hubspot.com/en/jobs/5986216?gh_jid=5986216",
+          "url": "https://careers.hubspot.com/en/jobs/5986215?gh_jid=5986215",
           "score": 0.326,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Lead Corporate Account Executive - France",
-          "url": "https://careers.hubspot.com/en/jobs/5986215?gh_jid=5986215",
+          "url": "https://careers.hubspot.com/en/jobs/5986216?gh_jid=5986216",
           "score": 0.326,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -381,13 +353,6 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Business Development Representative - DACH",
-          "url": "https://careers.hubspot.com/en/jobs/8035828?gh_jid=8035828",
-          "score": 0.2855,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
           "title": "Quote to Cash Coordinator - English Speaking",
           "url": "https://careers.hubspot.com/en/jobs/8385990?gh_jid=8385990",
           "score": 0.277,
@@ -449,13 +414,6 @@
           "title": "Director, Enterprise Sales (SLED)",
           "url": "https://careers.datadoghq.com/detail/8314112/?gh_jid=8314112",
           "score": 0.5606,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Director, Enterprise Sales",
-          "url": "https://careers.datadoghq.com/detail/8196248/?gh_jid=8196248",
-          "score": 0.5559,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -615,14 +573,14 @@
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
+          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
+          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -736,6 +694,13 @@
           "title": "Director, People Business Partner",
           "url": "https://careers.datadoghq.com/detail/8346056/?gh_jid=8346056",
           "score": 0.4643,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Technical Program Management - Technical Solutions Operations",
+          "url": "https://careers.datadoghq.com/detail/8010585/?gh_jid=8010585",
+          "score": 0.4627,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -911,15 +876,15 @@
         },
         {
           "title": "View position",
-          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/D3.F6B",
-          "score": 0.5199,
+          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/C5.F57",
+          "score": 0.5222,
           "matched": false,
-          "best_role": "distribution_intelligence_pm"
+          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "View position",
-          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/2E.662",
-          "score": 0.5161,
+          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/D3.F6B",
+          "score": 0.5199,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -958,8 +923,22 @@
       "url": "https://careers.snowflake.com/us/en/search-results",
       "error": null,
       "match_count": 0,
-      "top_score": 0.5068,
+      "top_score": 0.5467,
       "roles": [
+        {
+          "title": "Director, Product Management - Data Transformation (Frontier Engineering)",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSF4F6B8F160E64A9F85FD401DC17BC705EXTERNALENUS2C1EDE0E02C94F74B084FC1F5CCD83E2/Director-Product-Management-Data-Transformation-Frontier-Engineering",
+          "score": 0.5467,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Engineering Manager/Tech Lead Manager - Runtime Engineering",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS1A2EB216A9494A7E89038BC70665E116EXTERNALENUS819F71D8EE5F429B948D46669A760EDB/Engineering-Manager-Tech-Lead-Manager-Runtime-Engineering",
+          "score": 0.527,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
         {
           "title": "Account Executive, Enterprise Acquisition",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUS929A9FCE331D4B93AC7E2681A9303B6CEXTERNALENUS4948012B4BE9414884834F3DC18C0B4A/Account-Executive-Enterprise-Acquisition",
@@ -968,30 +947,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Staff Frontend Software Engineer, AI Product: Observe by Snowflake",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSB0AD4A46EC53449EB6C3EC7C7B32A9B0EXTERNALENUS4ACD9663EEBA41D18BD96EE6A94E1BF4/Staff-Frontend-Software-Engineer-AI-Product-Observe-by-Snowflake",
-          "score": 0.486,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Sales Development Representative",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSFDF4F34ACACE413C99081AE6A3DC55DDEXTERNALENUS3D6CD7D667A54E17B6AE58ABDF8BA0DF/Sales-Development-Representative",
-          "score": 0.4814,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "AI Solutions Specialist",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS005667D381C84A3EB974C234981DC4DAEXTERNALENUS9321B73A1BC941D296FBD4EC1818F046/AI-Solutions-Specialist",
-          "score": 0.472,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Staff Software Engineer, Snowpark Container Service",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS88EF57F481AB462B8038211D914D45B9EXTERNALENUSB470BF4346B44A31A1647181E7372D29/Staff-Software-Engineer-Snowpark-Container-Service",
-          "score": 0.4587,
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSE2872DA8A5A340F38502B07C99816129EXTERNALENUSA9B5D21F3ED941589B0576E65736A5DA/Sales-Development-Representative",
+          "score": 0.5037,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -1003,16 +961,23 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Software Engineer - Backend",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSDD524B932E4E4E3B84B44684A46E9148EXTERNALENUS3EB872AF0AB149868F72E7321FCD1538/Software-Engineer-Backend",
-          "score": 0.4542,
+          "title": "Software Engineer, AI Native Authoring",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSC6196999B5EC4BBB8786129CE5B675D2EXTERNALENUSEA0DF7AD11C541E687891AF6068FC8F6/Software-Engineer-AI-Native-Authoring",
+          "score": 0.453,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Staff Software Engineer",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS4514250A6E13401999C2DF1F586840A3EXTERNALENUS1C8DBE2C60B34D66A73F95DFFE416626/Staff-Software-Engineer",
-          "score": 0.4491,
+          "title": "Cloud Support Engineer - Japanese Speaking",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS32158E5D1B264CD58FE151B1D8EA01B9EXTERNALENUS1E128D1AB3D54FF38B3460A81165D27F/Cloud-Support-Engineer-Japanese-Speaking",
+          "score": 0.4499,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Financial Analyst, Marketing",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSB518A03E1791495DA52C03C4B115FA7EEXTERNALENUSE3FD11814A50453BBC1642E1B7FCCDAA/Senior-Financial-Analyst-Marketing",
+          "score": 0.4461,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -1024,9 +989,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Technical Account Manager, Observe",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSBCA63AE14AAE4D0A99D6D0457405DB56EXTERNALENUSE91C99B3175C44BFB30F3ADF815C2AA3/Technical-Account-Manager-Observe",
-          "score": 0.4248,
+          "title": "Software Engineer, Identity & Access Management",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS7450670F2689473A9D59EAB203EADBB5EXTERNALENUSD699971B0C2548E487337E8BD2328536/Software-Engineer-Identity-Access-Management",
+          "score": 0.4233,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         }
