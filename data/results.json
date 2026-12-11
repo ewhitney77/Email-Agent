@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:33:11+00:00",
+  "generated_at": "2026-12-11T09:07:54+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -60,14 +60,14 @@
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
+          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
+          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -101,13 +101,6 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Business Development Representative  - French",
-          "url": "https://careers.hubspot.com/en/jobs/8038103?gh_jid=8038103",
-          "score": 0.5104,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Principal Software Engineer- Data Infrastructure (SQL)",
           "url": "https://careers.hubspot.com/en/jobs/8439050?gh_jid=8439050",
           "score": 0.5068,
@@ -120,13 +113,6 @@
           "score": 0.5068,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Business Development Representative - Iberia",
-          "url": "https://careers.hubspot.com/en/jobs/8038105?gh_jid=8038105",
-          "score": 0.5027,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Principal Software Engineer, Breeze",
@@ -151,14 +137,14 @@
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
+          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
+          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -186,14 +172,14 @@
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/8223123?gh_jid=8223123",
+          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
           "score": 0.4237,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
+          "url": "https://careers.hubspot.com/en/jobs/8223123?gh_jid=8223123",
           "score": 0.4237,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -221,10 +207,24 @@
         },
         {
           "title": "Quote-to-Cash Manager",
+          "url": "https://careers.hubspot.com/en/jobs/8355669?gh_jid=8355669",
+          "score": 0.4053,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Quote-to-Cash Manager",
           "url": "https://careers.hubspot.com/en/jobs/8355664?gh_jid=8355664",
           "score": 0.4011,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Director, Trust Operations",
+          "url": "https://careers.hubspot.com/en/jobs/8391693?gh_jid=8391693",
+          "score": 0.3937,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Mid-Market Account Executive, DACH (German Speaker - Ireland Based)",
@@ -277,14 +277,14 @@
         },
         {
           "title": "Lead Corporate Account Executive - France",
-          "url": "https://careers.hubspot.com/en/jobs/5986215?gh_jid=5986215",
+          "url": "https://careers.hubspot.com/en/jobs/5986216?gh_jid=5986216",
           "score": 0.326,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Lead Corporate Account Executive - France",
-          "url": "https://careers.hubspot.com/en/jobs/5986216?gh_jid=5986216",
+          "url": "https://careers.hubspot.com/en/jobs/5986215?gh_jid=5986215",
           "score": 0.326,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -433,7 +433,7 @@
         },
         {
           "title": "Director, Enterprise Sales",
-          "url": "https://careers.datadoghq.com/detail/8303221/?gh_jid=8303221",
+          "url": "https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876",
           "score": 0.5519,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -484,13 +484,6 @@
           "title": "Commercial Account Executive (DACH)",
           "url": "https://careers.datadoghq.com/detail/5283132/?gh_jid=5283132",
           "score": 0.538,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Customer Success Manager (Key Accounts)",
-          "url": "https://careers.datadoghq.com/detail/8330344/?gh_jid=8330344",
-          "score": 0.5375,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -551,13 +544,6 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Commercial Account Executive - Boston",
-          "url": "https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543",
-          "score": 0.5199,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
           "title": "Curriculum Manager, Product",
           "url": "https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192",
           "score": 0.5152,
@@ -593,13 +579,6 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Commercial Account Executive - LATAM (Portuguese Speaking) - Denver",
-          "url": "https://careers.datadoghq.com/detail/7858788/?gh_jid=7858788",
-          "score": 0.5052,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
           "title": "Commercial Account Executive",
           "url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765",
           "score": 0.5051,
@@ -607,9 +586,23 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Commercial Account Executive - LATAM (Portuguese Speaking) - Boston",
+          "title": "Commercial Account Executive - LATAM (Portuguese-Speaking)",
+          "url": "https://careers.datadoghq.com/detail/7858788/?gh_jid=7858788",
+          "score": 0.5023,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Commercial Account Executive - LATAM (Portuguese-Speaking)",
           "url": "https://careers.datadoghq.com/detail/8147489/?gh_jid=8147489",
-          "score": 0.5002,
+          "score": 0.5023,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Commercial Account Executive",
+          "url": "https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543",
+          "score": 0.4987,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -678,7 +671,7 @@
         },
         {
           "title": "Director, Enterprise Security Sales",
-          "url": "https://careers.datadoghq.com/detail/8372066/?gh_jid=8372066",
+          "url": "https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299",
           "score": 0.4769,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -687,6 +680,13 @@
           "title": "Developer Advocate - Service Management EMEA",
           "url": "https://careers.datadoghq.com/detail/8161455/?gh_jid=8161455",
           "score": 0.4753,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Technical Account Management",
+          "url": "https://careers.datadoghq.com/detail/8472017/?gh_jid=8472017",
+          "score": 0.4743,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -762,14 +762,14 @@
         },
         {
           "title": "Certification Program Lead",
-          "url": "https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250",
+          "url": "https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469",
           "score": 0.4137,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Certification Program Lead",
-          "url": "https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469",
+          "url": "https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250",
           "score": 0.4137,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -848,6 +848,13 @@
         },
         {
           "title": "View position",
+          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/18.671",
+          "score": 0.5662,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "View position",
           "url": "https://www.comeet.com/jobs/cyera/17.008/careers/AE.B52",
           "score": 0.5633,
           "matched": false,
@@ -855,8 +862,22 @@
         },
         {
           "title": "View position",
+          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/20.85F-6F.400",
+          "score": 0.5628,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "View position",
           "url": "https://www.comeet.com/jobs/cyera/17.008/careers/A8.378",
           "score": 0.5554,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "View position",
+          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/08.67D",
+          "score": 0.5544,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -890,29 +911,8 @@
         },
         {
           "title": "View position",
-          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/58.57D",
-          "score": 0.4806,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "View position",
           "url": "https://www.comeet.com/jobs/cyera/17.008/careers/EC.937",
           "score": 0.4707,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "View position",
-          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/76.57C",
-          "score": 0.4264,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "View position",
-          "url": "https://www.comeet.com/jobs/cyera/17.008/careers/76.57E",
-          "score": 0.3756,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         }
@@ -923,22 +923,8 @@
       "url": "https://careers.snowflake.com/us/en/search-results",
       "error": null,
       "match_count": 0,
-      "top_score": 0.5467,
+      "top_score": 0.5068,
       "roles": [
-        {
-          "title": "Director, Product Management - Data Transformation (Frontier Engineering)",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSF4F6B8F160E64A9F85FD401DC17BC705EXTERNALENUS2C1EDE0E02C94F74B084FC1F5CCD83E2/Director-Product-Management-Data-Transformation-Frontier-Engineering",
-          "score": 0.5467,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Engineering Manager/Tech Lead Manager - Runtime Engineering",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS1A2EB216A9494A7E89038BC70665E116EXTERNALENUS819F71D8EE5F429B948D46669A760EDB/Engineering-Manager-Tech-Lead-Manager-Runtime-Engineering",
-          "score": 0.527,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
         {
           "title": "Account Executive, Enterprise Acquisition",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUS929A9FCE331D4B93AC7E2681A9303B6CEXTERNALENUS4948012B4BE9414884834F3DC18C0B4A/Account-Executive-Enterprise-Acquisition",
@@ -947,9 +933,30 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Staff Frontend Software Engineer, AI Product: Observe by Snowflake",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSB0AD4A46EC53449EB6C3EC7C7B32A9B0EXTERNALENUS4ACD9663EEBA41D18BD96EE6A94E1BF4/Staff-Frontend-Software-Engineer-AI-Product-Observe-by-Snowflake",
+          "score": 0.486,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
           "title": "Sales Development Representative",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSE2872DA8A5A340F38502B07C99816129EXTERNALENUSA9B5D21F3ED941589B0576E65736A5DA/Sales-Development-Representative",
-          "score": 0.5037,
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSFDF4F34ACACE413C99081AE6A3DC55DDEXTERNALENUS3D6CD7D667A54E17B6AE58ABDF8BA0DF/Sales-Development-Representative",
+          "score": 0.4814,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "AI Solutions Specialist",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS005667D381C84A3EB974C234981DC4DAEXTERNALENUS9321B73A1BC941D296FBD4EC1818F046/AI-Solutions-Specialist",
+          "score": 0.4769,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Staff Software Engineer, Snowpark Container Service",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS88EF57F481AB462B8038211D914D45B9EXTERNALENUSB470BF4346B44A31A1647181E7372D29/Staff-Software-Engineer-Snowpark-Container-Service",
+          "score": 0.4587,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -961,23 +968,16 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Software Engineer, AI Native Authoring",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSC6196999B5EC4BBB8786129CE5B675D2EXTERNALENUSEA0DF7AD11C541E687891AF6068FC8F6/Software-Engineer-AI-Native-Authoring",
-          "score": 0.453,
+          "title": "Software Engineer - Backend",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSDD524B932E4E4E3B84B44684A46E9148EXTERNALENUS3EB872AF0AB149868F72E7321FCD1538/Software-Engineer-Backend",
+          "score": 0.4542,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Cloud Support Engineer - Japanese Speaking",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS32158E5D1B264CD58FE151B1D8EA01B9EXTERNALENUS1E128D1AB3D54FF38B3460A81165D27F/Cloud-Support-Engineer-Japanese-Speaking",
-          "score": 0.4499,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Financial Analyst, Marketing",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSB518A03E1791495DA52C03C4B115FA7EEXTERNALENUSE3FD11814A50453BBC1642E1B7FCCDAA/Senior-Financial-Analyst-Marketing",
-          "score": 0.4461,
+          "title": "Staff Software Engineer",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS4514250A6E13401999C2DF1F586840A3EXTERNALENUS1C8DBE2C60B34D66A73F95DFFE416626/Staff-Software-Engineer",
+          "score": 0.4491,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -989,9 +989,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Software Engineer, Identity & Access Management",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS7450670F2689473A9D59EAB203EADBB5EXTERNALENUSD699971B0C2548E487337E8BD2328536/Software-Engineer-Identity-Access-Management",
-          "score": 0.4233,
+          "title": "Technical Account Manager, Observe",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSBCA63AE14AAE4D0A99D6D0457405DB56EXTERNALENUSE91C99B3175C44BFB30F3ADF815C2AA3/Technical-Account-Manager-Observe",
+          "score": 0.4248,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         }
@@ -1002,8 +1002,15 @@
       "url": "https://wasabi.com/company/careers",
       "error": null,
       "match_count": 0,
-      "top_score": 0.4718,
+      "top_score": 0.4872,
       "roles": [
+        {
+          "title": "Alliance Marketing Manager",
+          "url": "https://job-boards.greenhouse.io/wasabi/jobs/5508001008",
+          "score": 0.4872,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
         {
           "title": "Supply Chain Manager \u2013 Commodity Management",
           "url": "https://job-boards.greenhouse.io/wasabi/jobs/5362689008",
@@ -1056,6 +1063,162 @@
       ]
     },
     {
+      "company": "Zillow",
+      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
+      "error": null,
+      "match_count": 0,
+      "top_score": 0.4541,
+      "roles": [
+        {
+          "title": "Senior Software Development Engineer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer_P752293-1",
+          "score": 0.4541,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Product Manager, Onboarding & Activation",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--Agent-CRM_P751746-2",
+          "score": 0.4246,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior HR Business Partner, Customer Fulfillment Engineering",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-HR-Business-Partner--Customer-Fulfillment-Engineering_P752278-1",
+          "score": 0.3752,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Product Marketing Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior--Product-Marketing-Specialist_P752249-1",
+          "score": 0.3744,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Senior-Data-Scientist_P752126-1",
+          "score": 0.3399,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Scottsdale, AZ)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Scottsdale-AZ-N-Scottsdale-Rd/Remote-Mortgage-Loan-Officer--Scottsdale--AZ-_P750866-1",
+          "score": 0.3198,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Tennessee)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-TN/Remote-Mortgage-Loan-Officer--Tennessee-_P749658",
+          "score": 0.319,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Colorado)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-CO/Remote-Mortgage-Loan-Officer--Colorado-_P749646-1",
+          "score": 0.3181,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Employee Service Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Employee-Service-Specialist_P752168-1",
+          "score": 0.3164,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Condo Review Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Condo-Review-Specialist_P751979",
+          "score": 0.3161,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Utah)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-UT/Remote-Mortgage-Loan-Officer--Utah-_P749660-1",
+          "score": 0.3118,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Massachusetts)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-MA/Remote-Mortgage-Loan-Officer--Massachusetts-_P749580-1",
+          "score": 0.17,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Idaho)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-ID/Remote-Mortgage-Loan-Officer--Idaho-_P749615-1",
+          "score": 0.1694,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Arizona)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-AZ/Remote-Mortgage-Loan-Officer--Arizona-_P749612",
+          "score": 0.1575,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Oklahoma)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-OK/Remote-Mortgage-Loan-Officer--Oklahoma-_P749656-1",
+          "score": 0.1532,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (North Carolina)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-NC/Remote-Mortgage-Loan-Officer--North-Carolina-_P749585-1",
+          "score": 0.1492,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (New Mexico)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-NM/Remote-Mortgage-Loan-Officer--New-Mexico-_P749654-1",
+          "score": 0.1288,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Montana)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-MT/Remote-Mortgage-Loan-Officer--Montana-_P749653-1",
+          "score": 0.1209,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Connecticut)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-CT/Remote-Mortgage-Loan-Officer--Connecticut-_P749575-1",
+          "score": 0.1123,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Nevada)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-NV/Remote-Mortgage-Loan-Officer--Nevada-_P749616-1",
+          "score": 0.1098,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Zillow\u2019s Global Applicant Privacy Notice",
+          "url": "https://www.zillow.com/careers/global-applicant-privacy-notice/",
+          "score": 0.0673,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        }
+      ]
+    },
+    {
       "company": "Dynatrace",
       "url": "https://careers.dynatrace.com/",
       "error": null,
@@ -1079,7 +1242,7 @@
         {
           "title": "See all our locations",
           "url": "https://www.dynatrace.com/careers/locations/",
-          "score": 0.2152,
+          "score": 0.2148,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -1103,14 +1266,6 @@
     {
       "company": "Snyk",
       "url": "https://job-boards.greenhouse.io/snyk",
-      "error": null,
-      "match_count": 0,
-      "top_score": 0.0,
-      "roles": []
-    },
-    {
-      "company": "Zillow",
-      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
       "error": null,
       "match_count": 0,
       "top_score": 0.0,
