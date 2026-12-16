@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:56:05+00:00",
+  "generated_at": "2026-12-16T23:55:47+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -35,6 +35,13 @@
           "url": "https://careers.hubspot.com/en/jobs/7584492?gh_jid=7584492",
           "score": 0.6248,
           "matched": true,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Solutions Engineer - Sao Paulo, Hybrid",
+          "url": "https://careers.hubspot.com/en/jobs/8289092?gh_jid=8289092",
+          "score": 0.5787,
+          "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
@@ -206,25 +213,11 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Quote-to-Cash Manager",
-          "url": "https://careers.hubspot.com/en/jobs/8355664?gh_jid=8355664",
-          "score": 0.4011,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Director, Trust Operations",
           "url": "https://careers.hubspot.com/en/jobs/8391693?gh_jid=8391693",
           "score": 0.3937,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Global Category Specialist",
-          "url": "https://careers.hubspot.com/en/jobs/8346343?gh_jid=8346343",
-          "score": 0.3808,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Quote-to-Cash Coordinator - English Speaking",
@@ -421,14 +414,14 @@
         },
         {
           "title": "Commercial Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
+          "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
           "score": 0.5623,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
+          "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
           "score": 0.5623,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -470,14 +463,14 @@
         },
         {
           "title": "Director, Enterprise Sales",
-          "url": "https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876",
+          "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886",
           "score": 0.5519,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Director, Enterprise Sales",
-          "url": "https://careers.datadoghq.com/detail/8368886/?gh_jid=8368886",
+          "url": "https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876",
           "score": 0.5519,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -502,13 +495,6 @@
           "score": 0.5472,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Director, Enterprise Sales (Nordics)",
-          "url": "https://careers.datadoghq.com/detail/8429093/?gh_jid=8429093",
-          "score": 0.5466,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Commercial Customer Success Manager (Key Accounts) - Denver or San Francisco",
@@ -556,6 +542,13 @@
           "title": "Customer Success Manager (Key Accounts) - DACH",
           "url": "https://careers.datadoghq.com/detail/8243071/?gh_jid=8243071",
           "score": 0.5364,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Mid-Market Sales",
+          "url": "https://careers.datadoghq.com/detail/8429590/?gh_jid=8429590",
+          "score": 0.5358,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -624,14 +617,14 @@
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
+          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
+          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -647,13 +640,6 @@
           "title": "Commercial Account Executive",
           "url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765",
           "score": 0.5051,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Commercial Account Executive - LATAM (Portuguese-Speaking)",
-          "url": "https://careers.datadoghq.com/detail/7858788/?gh_jid=7858788",
-          "score": 0.5023,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -710,6 +696,13 @@
           "title": "Director, Engineering",
           "url": "https://careers.datadoghq.com/detail/8098863/?gh_jid=8098863",
           "score": 0.4773,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Director, Enterprise Security Sales",
+          "url": "https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299",
+          "score": 0.4769,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -818,8 +811,15 @@
       "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
       "error": null,
       "match_count": 0,
-      "top_score": 0.5363,
+      "top_score": 0.5405,
       "roles": [
+        {
+          "title": "Marketing Technologist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist_P751708-1",
+          "score": 0.5405,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
         {
           "title": "Marketing Technologist-2",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist-2_P751828-1",
@@ -835,16 +835,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Sales Consultant, SMB, Dotloop",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Sales-Consultant--SMB--Dotloop_P751869-1",
-          "score": 0.4298,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Marketing Technologist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist_P751708-1",
-          "score": 0.3491,
+          "title": "Senior Software Development Engineer, FrontEnd",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
+          "score": 0.3951,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -863,9 +856,23 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Remote Mortgage Loan Officer (Arizona)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-AZ/Remote-Mortgage-Loan-Officer--Arizona-_P749612",
+          "score": 0.3402,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
           "title": "Remote Mortgage Loan Officer (South Dakota)",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-SD/Remote-Mortgage-Loan-Officer--South-Dakota-_P749657-1",
           "score": 0.3375,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Oklahoma)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-OK/Remote-Mortgage-Loan-Officer--Oklahoma-_P749656-1",
+          "score": 0.3309,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -877,9 +884,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Remote Mortgage Loan Officer (Hawaii)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-HI/Remote-Mortgage-Loan-Officer--Hawaii-_P749614-1",
-          "score": 0.3274,
+          "title": "Remote Mortgage Loan Officer (Colorado)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-CO/Remote-Mortgage-Loan-Officer--Colorado-_P749646-1",
+          "score": 0.3281,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -905,6 +912,20 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Remote Mortgage Loan Officer (Oregon)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-OR/Remote-Mortgage-Loan-Officer--Oregon-_P749617-1",
+          "score": 0.315,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Workforce Capability Insights Strategist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Workforce-Capability-Insights-Strategist_P752146",
+          "score": 0.314,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "Remote Mortgage Loan Officer (Montana)",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-MT/Remote-Mortgage-Loan-Officer--Montana-_P749653-1",
           "score": 0.3139,
@@ -926,39 +947,11 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Corporate Communications Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Corporate-Communications-Manager_P750874-1",
-          "score": 0.2272,
+          "title": "Market Manager, Listing Marketing Adoption",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Specialist--Customer-Success_P752364",
+          "score": 0.28,
           "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Arizona)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-AZ/Remote-Mortgage-Loan-Officer--Arizona-_P749612",
-          "score": 0.1575,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Oklahoma)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-OK/Remote-Mortgage-Loan-Officer--Oklahoma-_P749656-1",
-          "score": 0.1532,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Colorado)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-CO/Remote-Mortgage-Loan-Officer--Colorado-_P749646-1",
-          "score": 0.141,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (Oregon)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-OR/Remote-Mortgage-Loan-Officer--Oregon-_P749617-1",
-          "score": 0.136,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
+          "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Zillow\u2019s Global Applicant Privacy Notice",
@@ -1144,7 +1137,7 @@
         {
           "title": "See all our locations",
           "url": "https://www.dynatrace.com/careers/locations/",
-          "score": 0.2153,
+          "score": 0.2151,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
