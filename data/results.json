@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:00:28+00:00",
+  "generated_at": "2026-12-18T04:30:30+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -804,21 +804,35 @@
       "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
       "error": null,
       "match_count": 0,
-      "top_score": 0.5423,
+      "top_score": 0.5376,
       "roles": [
         {
-          "title": "Marketing Technologist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist_P751708-1",
-          "score": 0.5423,
+          "title": "Marketing Technologist-2",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist-2_P751828-1",
+          "score": 0.5376,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Software Development Engineer",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Software-Development-Engineer_P750928-1",
-          "score": 0.4446,
+          "title": "Manager, Preferred",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Manager--Preferred_P752353-1",
+          "score": 0.4825,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Software Development Engineer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer_P752383-1",
+          "score": 0.4808,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Software Development Engineer, FrontEnd",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
+          "score": 0.3952,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Marketing Specialist, Paid Social",
@@ -828,25 +842,11 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Market Manager, Listing Marketing Adoption",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Specialist--Customer-Success_P752364",
-          "score": 0.3795,
+          "title": "Marketing Technologist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist_P751708-1",
+          "score": 0.3491,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Recruiter",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Recruiter_P752362-1",
-          "score": 0.3601,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Marketing Technologist-2",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Marketing-Technologist-2_P751828-1",
-          "score": 0.3509,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Remote Mortgage Loan Officer (Scottsdale, AZ)",
@@ -856,11 +856,11 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Remote Mortgage Loan Officer (Idaho)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-ID/Remote-Mortgage-Loan-Officer--Idaho-_P749615-1",
-          "score": 0.338,
+          "title": "Recruiter",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Recruiter_P752355-1",
+          "score": 0.3401,
           "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
+          "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Workforce Capability Insights Strategist",
@@ -873,13 +873,6 @@
           "title": "Remote Mortgage Loan Officer (Utah)",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-UT/Remote-Mortgage-Loan-Officer--Utah-_P749660-1",
           "score": 0.3137,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Remote Mortgage Loan Officer (New Mexico)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-NM/Remote-Mortgage-Loan-Officer--New-Mexico-_P749654-1",
-          "score": 0.3053,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -898,6 +891,13 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Market Manager, Listing Marketing Adoption",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Specialist--Customer-Success_P752364",
+          "score": 0.28,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "Software Development Engineer",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Software-Development-Engineer_P750929-1",
           "score": 0.2784,
@@ -905,9 +905,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Senior Software Development Engineer, FrontEnd",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
-          "score": 0.2737,
+          "title": "Software Development Engineer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Software-Development-Engineer_P750928-1",
+          "score": 0.2784,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -920,8 +920,15 @@
         },
         {
           "title": "Recruiter",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Recruiter_P752355-1",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Recruiter_P752362-1",
           "score": 0.1906,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Remote Mortgage Loan Officer (Idaho)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-ID/Remote-Mortgage-Loan-Officer--Idaho-_P749615-1",
+          "score": 0.1694,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -929,13 +936,6 @@
           "title": "Remote Mortgage Loan Officer (Arizona)",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-AZ/Remote-Mortgage-Loan-Officer--Arizona-_P749612",
           "score": 0.1575,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Manager, Preferred",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Manager--Preferred_P752353-1",
-          "score": 0.1553,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -960,33 +960,12 @@
       "url": "https://careers.snowflake.com/us/en/search-results",
       "error": null,
       "match_count": 0,
-      "top_score": 0.5381,
+      "top_score": 0.4928,
       "roles": [
-        {
-          "title": "Principal Software Engineer - Agentic Pipelines",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS7640FF4D3E8744D0A4ECCFD35DBC1141EXTERNALENUSDD0B29A36BC84D6C8FA679DA445C70BD/Principal-Software-Engineer-Agentic-Pipelines",
-          "score": 0.5381,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Sales Development Representative",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSE2872DA8A5A340F38502B07C99816129EXTERNALENUSA9B5D21F3ED941589B0576E65736A5DA/Sales-Development-Representative",
-          "score": 0.5037,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
         {
           "title": "Sales Development Representative",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUS3E246C1E83B44EB9BA59D2977925DAFAEXTERNALENUSC9650A88AEB84696BC88357D2BC7CAAA/Sales-Development-Representative",
           "score": 0.4928,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior/Staff System Research Engineer \u2013 LLM Inference Optimization",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSBE476545BF294816B88D83C79973A880EXTERNALENUS9E0AE021F2644EFBBC8026C04BD06DF6/Senior-Staff-System-Research-Engineer-LLM-Inference-Optimization",
-          "score": 0.4631,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -998,16 +977,16 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Senior Manager, Brand Design",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS8B0A60AE2DFE4352BFE92F6BAE3A533EEXTERNALENUS0861407749B644A4A6593BDA16B102D4/Senior-Manager-Brand-Design",
-          "score": 0.4593,
+          "title": "Software Engineer-CXE - Frontier Engineering",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSA6C824EA783549DB8C6041E6E3D1E5BCEXTERNALENUSE56587DCDC4643E5A93E94D479FDB754/Software-Engineer-CXE-Frontier-Engineering",
+          "score": 0.4549,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Software Engineer-CXE - Frontier Engineering",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSA6C824EA783549DB8C6041E6E3D1E5BCEXTERNALENUSE56587DCDC4643E5A93E94D479FDB754/Software-Engineer-CXE-Frontier-Engineering",
-          "score": 0.4549,
+          "title": "Cloud Support Engineer (Night Shift)",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS13A9BFC36D4843408CDA8CF848F9F9D3EXTERNALENUS86DA04ED74B34CDEAA8698CB580F63A6/Cloud-Support-Engineer-Night-Shift",
+          "score": 0.444,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -1026,9 +1005,30 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "PRINCIPAL PRACTICE MANAGER - Federal",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS363B3B2A3C834EEA9656558A2C08944BEXTERNALENUSA47CF098E8B546869858901DCBD876BD/PRINCIPAL-PRACTICE-MANAGER-Federal",
-          "score": 0.3993,
+          "title": "Principal Program Manager - Federal",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS342A258BAB024D45AEF72E3D958C667DEXTERNALENUSF596649B757C446C8F2B1EE3B5C0CD13/Principal-Program-Manager-Federal",
+          "score": 0.4143,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Deal Desk Manager",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSCD85AE533B8E4CB8AE652A7504CBA8ACEXTERNALENUSD67D6FFAB5E848EAB6B4BF6E0795A150/Senior-Deal-Desk-Manager",
+          "score": 0.408,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "People Partner",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSE2E6AF5C2DEE403E8E5CB25D8902F947EXTERNALENUS988986ADE6F344B48D1DBCCC6868A1A7/People-Partner",
+          "score": 0.3949,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Commercial Solution Engineer - Expansion",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSD764F11C1A664FC386F55C559500BCB7EXTERNALENUS86E9CE4D728843AC8D6245EA073A72D1/Commercial-Solution-Engineer-Expansion",
+          "score": 0.3652,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         }
