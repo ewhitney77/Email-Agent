@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:21:35+00:00",
+  "generated_at": "2026-12-19T11:41:38+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -554,14 +554,14 @@
         },
         {
           "title": "Customer Success Associate",
-          "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716",
+          "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010",
           "score": 0.5203,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Customer Success Associate",
-          "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010",
+          "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716",
           "score": 0.5203,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -582,14 +582,14 @@
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
+          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
+          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -793,6 +793,13 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Engineering Manager/Tech Lead Manager - Runtime Engineering",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS1A2EB216A9494A7E89038BC70665E116EXTERNALENUS819F71D8EE5F429B948D46669A760EDB/Engineering-Manager-Tech-Lead-Manager-Runtime-Engineering",
+          "score": 0.527,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
           "title": "Senior Content Marketing Manager",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUS8F76E992049440619EDCF501153DD248EXTERNALENUSEA667605BC5A48A1A6029029E0606677/Senior-Content-Marketing-Manager",
           "score": 0.4883,
@@ -835,9 +842,9 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Engineering Manager/Tech Lead Manager - Runtime Engineering",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS1A2EB216A9494A7E89038BC70665E116EXTERNALENUS819F71D8EE5F429B948D46669A760EDB/Engineering-Manager-Tech-Lead-Manager-Runtime-Engineering",
-          "score": 0.4373,
+          "title": "Senior Software Engineer - Foundation DB",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS306F82DC2771411EA16EC41AB672D39BEXTERNALENUS5A4A6EA7FCFB463983CE90266CAD1548/Senior-Software-Engineer-Foundation-DB",
+          "score": 0.4352,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -847,13 +854,6 @@
           "score": 0.4132,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Software Engineer - Foundation DB",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS306F82DC2771411EA16EC41AB672D39BEXTERNALENUS5A4A6EA7FCFB463983CE90266CAD1548/Senior-Software-Engineer-Foundation-DB",
-          "score": 0.3146,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
         }
       ]
     },
