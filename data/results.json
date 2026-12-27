@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:52:02+00:00",
+  "generated_at": "2026-12-27T22:02:06+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -74,14 +74,14 @@
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
+          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer, Release Engineering",
-          "url": "https://careers.hubspot.com/en/jobs/8046596?gh_jid=8046596",
+          "url": "https://careers.hubspot.com/en/jobs/7988809?gh_jid=7988809",
           "score": 0.54,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -109,14 +109,14 @@
         },
         {
           "title": "Associate, Corporate Development",
-          "url": "https://careers.hubspot.com/en/jobs/8507301?gh_jid=8507301",
+          "url": "https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961",
           "score": 0.5163,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Associate, Corporate Development",
-          "url": "https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961",
+          "url": "https://careers.hubspot.com/en/jobs/8507301?gh_jid=8507301",
           "score": 0.5163,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -158,14 +158,14 @@
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
+          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
+          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -393,14 +393,14 @@
         },
         {
           "title": "Commercial Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
+          "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
           "score": 0.5623,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
+          "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
           "score": 0.5623,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -589,14 +589,14 @@
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
+          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
+          "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
           "score": 0.5083,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -787,6 +787,162 @@
           "title": "Customer Success Associate",
           "url": "https://careers.datadoghq.com/detail/6009779/?gh_jid=6009779",
           "score": -0.0244,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        }
+      ]
+    },
+    {
+      "company": "Zillow",
+      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
+      "error": null,
+      "match_count": 0,
+      "top_score": 0.5353,
+      "roles": [
+        {
+          "title": "Principal Machine Learning Engineer (Agent Orchestration)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Machine-Learning-Engineer--Agentic-AI_P747954",
+          "score": 0.5353,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Software Development Engineer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer_P752286-1",
+          "score": 0.5176,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "HR Process Analyst",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/HR-Process-Analyst_P752384-1",
+          "score": 0.5018,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Principal Program Manager, ZHL Sales Performance",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Program-Manager--ZHL-Sales-Performance_P752420-2",
+          "score": 0.4985,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Principal Program Manager, ZHL Field Operations",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Program-Manager--ZHL-Field-Operations_P752421-1",
+          "score": 0.4924,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Technical Program Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Senior-Technical-Program-Manager_P751305-1",
+          "score": 0.4853,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Marketing Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Marketing-Specialist_P751860-1",
+          "score": 0.4758,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Manager, Support, Follow Up Boss",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Support--Follow-Up-Boss_P752345",
+          "score": 0.4657,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Preview Broker Senior Customer Success Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Preview-Broker-Senior-Customer-Success-Manager_P752424",
+          "score": 0.4628,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Workday Developer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Workday-Developer_P751165-1",
+          "score": 0.456,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Software Engineering, Full Stack",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Software-Engineering--Full-Stack_P752268",
+          "score": 0.412,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Software Development Engineer, Full Stack",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Software-Development-Engineer--Full-Stack_P752253-1",
+          "score": 0.4031,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Corporate Development Senior Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Manager--Corporate-Development_P750773",
+          "score": 0.4016,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Software Development Engineer, Full Stack",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Software-Development-Engineer--Full-Stack_P752252-1",
+          "score": 0.4016,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Engineering Manager, Usage and Delivery",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Software-Development-Manager--Usage-and-Delivery_P752196-2",
+          "score": 0.3898,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Workday Analyst",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Workday-Analyst_P751224-1",
+          "score": 0.3825,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Principal Software Development Engineer, Design Systems (Web)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Software-Development-Engineer---Design-Systems--Web-_P751751-2",
+          "score": 0.3807,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Frontend Software Development Engineer - Mexico",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Senior-Frontend-Software-Development-Engineer---Mexico_P751472-1",
+          "score": 0.3626,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Mortgage Pricing & Margin Management Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Mortgage-Pricing---Margin-Management-Manager_P752368-1",
+          "score": 0.3327,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Mortgage Loan Closer",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Mortgage-Loan-Closer_P751370",
+          "score": 0.2749,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Zillow\u2019s Global Applicant Privacy Notice",
+          "url": "https://www.zillow.com/careers/global-applicant-privacy-notice/",
+          "score": 0.0673,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         }
@@ -991,14 +1147,6 @@
     {
       "company": "Snyk",
       "url": "https://job-boards.greenhouse.io/snyk",
-      "error": null,
-      "match_count": 0,
-      "top_score": 0.0,
-      "roles": []
-    },
-    {
-      "company": "Zillow",
-      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
       "error": null,
       "match_count": 0,
       "top_score": 0.0,
