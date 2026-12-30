@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:17:31+00:00",
+  "generated_at": "2026-12-30T05:27:49+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -39,28 +39,28 @@
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
-          "score": 0.5722,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Solutions Engineer - Polish speaking",
           "url": "https://careers.hubspot.com/en/jobs/8066767?gh_jid=8066767",
           "score": 0.5722,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Principal Machine Learning Engineer",
-          "url": "https://careers.hubspot.com/en/jobs/8236723?gh_jid=8236723",
-          "score": 0.5652,
+          "title": "Senior Solutions Engineer - Polish speaking",
+          "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
+          "score": 0.5722,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Principal Machine Learning Engineer",
           "url": "https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193",
+          "score": 0.5652,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Principal Machine Learning Engineer",
+          "url": "https://careers.hubspot.com/en/jobs/8236723?gh_jid=8236723",
           "score": 0.5652,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -144,14 +144,14 @@
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
+          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
+          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -547,14 +547,14 @@
         },
         {
           "title": "Customer Success Associate",
-          "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010",
+          "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716",
           "score": 0.5203,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Customer Success Associate",
-          "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716",
+          "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010",
           "score": 0.5203,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -886,13 +886,6 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Software Engineer, AI Native Authoring",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUSC6196999B5EC4BBB8786129CE5B675D2EXTERNALENUSEA0DF7AD11C541E687891AF6068FC8F6/Software-Engineer-AI-Native-Authoring",
-          "score": 0.453,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Senior Forward Deployed Engineer, Frontier Engineering - Applied AI",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUSA253CD7A2E69453EB8B604BE3E91B6C2EXTERNALENUS12455179F3FF4739B8C0C21F3C116B87/Senior-Forward-Deployed-Engineer-Frontier-Engineering-Applied-AI",
           "score": 0.4526,
@@ -924,6 +917,13 @@
           "title": "Commercial Account Executive - African Markets",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUS2764B7E0D657467CB25E8611D74C1356EXTERNALENUSE42EB1C87D6D497EB5C6DCA41BE23BA1/Commercial-Account-Executive-African-Markets",
           "score": 0.4326,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Software Engineer, AI Native Authoring",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUSC6196999B5EC4BBB8786129CE5B675D2EXTERNALENUSEA0DF7AD11C541E687891AF6068FC8F6/Software-Engineer-AI-Native-Authoring",
+          "score": 0.3415,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         }
