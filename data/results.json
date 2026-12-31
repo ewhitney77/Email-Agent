@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:54:59+00:00",
+  "generated_at": "2026-12-31T05:34:01+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -18,14 +18,14 @@
       "roles": [
         {
           "title": "Lead Solutions Engineer | Upmarket, ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/7873690?gh_jid=7873690",
+          "url": "https://careers.hubspot.com/en/jobs/8401399?gh_jid=8401399",
           "score": 0.663,
           "matched": true,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Lead Solutions Engineer | Upmarket, ANZ",
-          "url": "https://careers.hubspot.com/en/jobs/8401399?gh_jid=8401399",
+          "url": "https://careers.hubspot.com/en/jobs/7873690?gh_jid=7873690",
           "score": 0.663,
           "matched": true,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -53,28 +53,28 @@
         },
         {
           "title": "Senior Solutions Engineer - Polish speaking",
-          "url": "https://careers.hubspot.com/en/jobs/8066767?gh_jid=8066767",
-          "score": 0.5722,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Solutions Engineer - Polish speaking",
           "url": "https://careers.hubspot.com/en/jobs/7741758?gh_jid=7741758",
           "score": 0.5722,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Principal Machine Learning Engineer",
-          "url": "https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193",
-          "score": 0.5652,
+          "title": "Senior Solutions Engineer - Polish speaking",
+          "url": "https://careers.hubspot.com/en/jobs/8066767?gh_jid=8066767",
+          "score": 0.5722,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Principal Machine Learning Engineer",
           "url": "https://careers.hubspot.com/en/jobs/8236723?gh_jid=8236723",
+          "score": 0.5652,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Principal Machine Learning Engineer",
+          "url": "https://careers.hubspot.com/en/jobs/8175193?gh_jid=8175193",
           "score": 0.5652,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
@@ -151,14 +151,14 @@
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
+          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Principal Software Engineer- Observability",
-          "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
+          "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
           "score": 0.4595,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -386,14 +386,14 @@
         },
         {
           "title": "Commercial Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
+          "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
           "score": 0.5623,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Commercial Sales Engineer",
-          "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
+          "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
           "score": 0.5623,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -554,14 +554,14 @@
         },
         {
           "title": "Customer Success Associate",
-          "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716",
+          "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010",
           "score": 0.5203,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Customer Success Associate",
-          "url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010",
+          "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716",
           "score": 0.5203,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
@@ -786,6 +786,162 @@
       ]
     },
     {
+      "company": "Zillow",
+      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
+      "error": null,
+      "match_count": 0,
+      "top_score": 0.5485,
+      "roles": [
+        {
+          "title": "Senior Lifecycle Marketing Operations Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Audience_P750925-1",
+          "score": 0.5485,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Lifecycle Marketing Operations Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Templates_P751060-1",
+          "score": 0.5419,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Principal Applied Scientist (User Modeling & World Model)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Applied-Scientist--User-Modeling-_P751443-1",
+          "score": 0.5361,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Growth Account Executive, Agent Software and Advertising",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Growth-Account-Executive--Agent-Software-and-Advertising_P751688-1",
+          "score": 0.466,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Learning Operations Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Learning-Operations-Manager_P752422-1",
+          "score": 0.4289,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Frontline Marketing Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Frontline-Marketing-Manager_P752176-1",
+          "score": 0.4275,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "LMS Administrator",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/LMS-Administrator_P751725-1",
+          "score": 0.4102,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Manager, Production Support",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Manager--Production-Support_P752250-1",
+          "score": 0.4035,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Data-Scientist_P751528-2",
+          "score": 0.391,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Data-Scientist_P751219-2",
+          "score": 0.391,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Lifecycle Marketing Operations Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Audience_P750923-1",
+          "score": 0.3718,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Manager, Mortgage Loan Closing",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Manager--Mortgage-Loan-Closing_P751664-1",
+          "score": 0.3351,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Investor Suspense Analyst-1",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Investor-Suspense-Analyst-1_P752112-2",
+          "score": 0.3346,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "HR Process Analyst",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/HR-Process-Analyst_P752384-1",
+          "score": 0.3133,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Software Development Engineer, Fullstack",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Software-Development-Engineer--Fullstack_P751530",
+          "score": 0.2834,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Senior Software Development Engineer, FrontEnd",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
+          "score": 0.2737,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Funding Coordinator",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Funding-Coordinator_P751704-1",
+          "score": 0.1979,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Manager, Preferred",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Manager--Preferred_P752353-1",
+          "score": 0.1553,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Manager, Mortgage Loan Underwriting",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Manager--Mortgage-Loan-Underwriting_P752116",
+          "score": 0.1135,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Manager, Apraisal Order",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Manager--Apraisal-Order_P752118-1",
+          "score": 0.0821,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Zillow\u2019s Global Applicant Privacy Notice",
+          "url": "https://www.zillow.com/careers/global-applicant-privacy-notice/",
+          "score": 0.0673,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        }
+      ]
+    },
+    {
       "company": "Snowflake",
       "url": "https://careers.snowflake.com/us/en/search-results",
       "error": null,
@@ -858,9 +1014,9 @@
         {
           "title": "IT Auditor",
           "url": "https://careers.snowflake.com/us/en/job/SNCOUS8CEFBCD4AC6A4963A10608C99B0BE0AAEXTERNALENUSE5806ABED4164DAEB08688A519A4BC62/IT-Auditor",
-          "score": 0.2571,
+          "score": 0.4132,
           "matched": false,
-          "best_role": "distribution_intelligence_pm"
+          "best_role": "cribl_sr_pm_pipeline_generation"
         }
       ]
     },
@@ -984,14 +1140,6 @@
     {
       "company": "Snyk",
       "url": "https://job-boards.greenhouse.io/snyk",
-      "error": null,
-      "match_count": 0,
-      "top_score": 0.0,
-      "roles": []
-    },
-    {
-      "company": "Zillow",
-      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
       "error": null,
       "match_count": 0,
       "top_score": 0.0,
