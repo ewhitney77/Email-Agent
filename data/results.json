@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:46:42+00:00",
+  "generated_at": "2027-01-01T23:25:48+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -790,8 +790,15 @@
       "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External",
       "error": null,
       "match_count": 0,
-      "top_score": 0.558,
+      "top_score": 0.5629,
       "roles": [
+        {
+          "title": "Senior Product Manager, Accounting",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--Accounting_P752331",
+          "score": 0.5629,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
         {
           "title": "Senior Lifecycle Marketing Operations Specialist",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Templates_P751060-1",
@@ -800,9 +807,44 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
+          "title": "Senior Lifecycle Marketing Operations Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Audience_P750925-1",
+          "score": 0.5544,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Data-Scientist_P751219-2",
+          "score": 0.5524,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "SEO Product Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/SEO-Product-Manager_P751410-1",
+          "score": 0.5381,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Principal Applied Scientist (User Modeling & World Model)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Applied-Scientist--User-Modeling-_P751443-1",
+          "score": 0.5264,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
           "title": "HR Process Analyst",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/HR-Process-Analyst_P752384-1",
           "score": 0.5011,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Senior Lifecycle Marketing Operations Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Audience_P750923-1",
+          "score": 0.481,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -842,6 +884,20 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
+          "title": "Frontline Marketing Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Frontline-Marketing-Manager_P752176-1",
+          "score": 0.4079,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "LMS Administrator",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/LMS-Administrator_P751725-1",
+          "score": 0.4059,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
           "title": "Senior Software Development Engineer, FrontEnd",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
           "score": 0.4015,
@@ -849,39 +905,18 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Data Scientist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Data-Scientist_P751219-2",
-          "score": 0.391,
+          "title": "Title Order Specialist",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Title-Order-Specialist_P752111-1",
+          "score": 0.3724,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "Investor Suspense Analyst-1",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Investor-Suspense-Analyst-1_P752112-2",
+          "score": 0.3288,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "SEO Product Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/SEO-Product-Manager_P751410-1",
-          "score": 0.377,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Lifecycle Marketing Operations Specialist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Audience_P750925-1",
-          "score": 0.3718,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Frontline Marketing Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Frontline-Marketing-Manager_P752176-1",
-          "score": 0.3691,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Lifecycle Marketing Operations Specialist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Lifecycle-Marketing-Operations-Specialist--Audience_P750923-1",
-          "score": 0.2832,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Senior Applications Analyst - Billing (Zuora)",
@@ -891,46 +926,11 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Senior Product Manager, Accounting",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--Accounting_P752331",
-          "score": 0.2544,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
           "title": "Funding Coordinator",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Funding-Coordinator_P751704-1",
           "score": 0.2364,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Title Order Specialist",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Title-Order-Specialist_P752111-1",
-          "score": 0.2195,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Investor Suspense Analyst-1",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Investor-Suspense-Analyst-1_P752112-2",
-          "score": 0.199,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "LMS Administrator",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/LMS-Administrator_P751725-1",
-          "score": 0.1988,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Principal Applied Scientist (User Modeling & World Model)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Applied-Scientist--User-Modeling-_P751443-1",
-          "score": 0.1842,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Zillow\u2019s Global Applicant Privacy Notice",
@@ -1005,16 +1005,16 @@
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "Corporate Counsel Commercial",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS4965FBE6D5514A6D95594AB72D399C5BEXTERNALENUSE79C790B30074B0A811A2DAD1BBA5186/Corporate-Counsel-Commercial",
-          "score": 0.4325,
+          "title": "IT Auditor",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS8CEFBCD4AC6A4963A10608C99B0BE0AAEXTERNALENUSE5806ABED4164DAEB08688A519A4BC62/IT-Auditor",
+          "score": 0.4132,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
-          "title": "IT Auditor",
-          "url": "https://careers.snowflake.com/us/en/job/SNCOUS8CEFBCD4AC6A4963A10608C99B0BE0AAEXTERNALENUSE5806ABED4164DAEB08688A519A4BC62/IT-Auditor",
-          "score": 0.4132,
+          "title": "Corporate Counsel Commercial",
+          "url": "https://careers.snowflake.com/us/en/job/SNCOUS4965FBE6D5514A6D95594AB72D399C5BEXTERNALENUSE79C790B30074B0A811A2DAD1BBA5186/Corporate-Counsel-Commercial",
+          "score": 0.211,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         }
