@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:20:55+00:00",
+  "generated_at": "2027-01-01T05:52:19+00:00",
   "threshold": 0.6,
   "embedding_backend": "sentence-transformers",
   "ideal_roles": [
@@ -821,23 +821,16 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "SEO Product Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/SEO-Product-Manager_P751410-1",
-          "score": 0.5386,
+          "title": "Principal Applied Scientist (User Modeling & World Model)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Applied-Scientist--User-Modeling-_P751443-1",
+          "score": 0.5373,
           "matched": false,
-          "best_role": "distribution_intelligence_pm"
+          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "HR Process Analyst",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/HR-Process-Analyst_P752384-1",
           "score": 0.4968,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Senior Applications Analyst - Billing (Zuora)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-TX/Senior-Applications-Analyst---Billing_P751615",
-          "score": 0.4766,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
         },
@@ -856,18 +849,18 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
+          "title": "Software Development Engineer, Fullstack",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Software-Development-Engineer--Fullstack_P751530",
+          "score": 0.4472,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
           "title": "Principal Product Manager, Quote-to-Cash",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Quote-to-Cash_P751935",
           "score": 0.4312,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Learning Operations Manager",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Learning-Operations-Manager_P752422-1",
-          "score": 0.4293,
-          "matched": false,
-          "best_role": "distribution_intelligence_pm"
         },
         {
           "title": "Frontline Marketing Manager",
@@ -891,6 +884,27 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
+          "title": "Senior Software Development Engineer, FrontEnd",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
+          "score": 0.3952,
+          "matched": false,
+          "best_role": "distribution_intelligence_pm"
+        },
+        {
+          "title": "Learning Operations Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Learning-Operations-Manager_P752422-1",
+          "score": 0.3837,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
+          "title": "SEO Product Manager",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/SEO-Product-Manager_P751410-1",
+          "score": 0.377,
+          "matched": false,
+          "best_role": "cribl_sr_pm_pipeline_generation"
+        },
+        {
           "title": "Title Order Specialist",
           "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Title-Order-Specialist_P752111-1",
           "score": 0.3724,
@@ -905,16 +919,9 @@
           "best_role": "distribution_intelligence_pm"
         },
         {
-          "title": "Software Development Engineer, Fullstack",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Mexico-City/Software-Development-Engineer--Fullstack_P751530",
-          "score": 0.2834,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
-        },
-        {
-          "title": "Senior Software Development Engineer, FrontEnd",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Senior-Software-Development-Engineer--FrontEnd_P752181-1",
-          "score": 0.2737,
+          "title": "Senior Applications Analyst - Billing (Zuora)",
+          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-TX/Senior-Applications-Analyst---Billing_P751615",
+          "score": 0.2806,
           "matched": false,
           "best_role": "cribl_sr_pm_pipeline_generation"
         },
@@ -924,13 +931,6 @@
           "score": 0.2406,
           "matched": false,
           "best_role": "distribution_intelligence_pm"
-        },
-        {
-          "title": "Principal Applied Scientist (User Modeling & World Model)",
-          "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Applied-Scientist--User-Modeling-_P751443-1",
-          "score": 0.1842,
-          "matched": false,
-          "best_role": "cribl_sr_pm_pipeline_generation"
         },
         {
           "title": "Zillow\u2019s Global Applicant Privacy Notice",
